@@ -225,7 +225,9 @@ export const NavigationLinks = memo<NavigationLinksProps>(
                 <button
                   type="button"
                   onClick={() =>
-                    handleScrollToSection(sectionIds?.[section.id] ?? section.id)
+                    handleScrollToSection(
+                      sectionIds?.[section.id] ?? section.id
+                    )
                   }
                   className="w-full text-left text-slate-300 hover:text-white hover:bg-white/[0.05] px-3 py-1.5 rounded-lg transition-colors text-xs font-normal flex items-center justify-between group"
                 >

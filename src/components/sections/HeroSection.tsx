@@ -3,6 +3,7 @@
 import { useLanguage } from '@/contexts/LanguageContext';
 import Image from 'next/image';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
+import ContourTide from '@/components/ContourTide';
 
 type HeroSectionProps = {
   scrollToSection: (sectionId: string) => void;
@@ -16,11 +17,7 @@ export default function HeroSection({ scrollToSection }: HeroSectionProps) {
       id="hero"
       className="relative min-h-screen flex items-center justify-center bg-[#090d16] text-slate-100 overflow-hidden pt-20 pb-16"
     >
-      {/* Architectural subtle background grid - no blurred gradient blobs */}
-      <div
-        className="absolute inset-0 pointer-events-none opacity-40 bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_40%,#000_60%,transparent_100%)]"
-        aria-hidden="true"
-      />
+      <ContourTide />
 
       {/* Top right language switcher */}
       <div className="absolute top-6 right-6 z-20">
